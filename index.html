@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LUXORA TILES</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+<!-- ===== NAVBAR START ===== -->
+<nav class="navbar navbar-expand-lg luxora-navbar fixed-top">
+    <div class="container">
+
+        <!-- BRAND LOGO -->
+        <a class="navbar-brand d-flex align-items-center luxora-brand">
+            <img src="images/logo/luxora_tiles_logo.jpeg" alt="Luxora Tiles Logo" class="luxora-logo">
+            <span class="brand-text">LUXORA TILES</span>
+        </a>
+
+        <!-- TOGGLER -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#luxoraNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- NAV LINKS -->
+        <div class="collapse navbar-collapse" id="luxoraNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+
+                <li class="nav-item">
+                    <a class="nav-link luxora-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link luxora-link dropdown-toggle" data-bs-toggle="dropdown">
+                        Tiles
+                    </a>
+
+                    <ul class="dropdown-menu luxora-dropdown">
+
+                        <!-- Bedroom -->
+                        <li class="category-item" data-target="bedroom">
+                            <span class="dropdown-item category-title">Bedroom Tiles</span>
+                            <ul class="subcategory" id="bedroom">
+                                <li><a class="dropdown-item" href="bedroomfloor.html">Floor Tiles</a></li>
+                                <li><a class="dropdown-item" href="bedroomwall.html">Wall Tiles</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Kitchen -->
+                        <li class="category-item" data-target="kitchen">
+                            <span class="dropdown-item category-title">Kitchen Tiles</span>
+                            <ul class="subcategory" id="kitchen">
+                                <li><a class="dropdown-item" href="kitchenfloor.html">Floor Tiles</a></li>
+                                <li><a class="dropdown-item" href="kitchenwall.html">Wall Tiles</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Living Room -->
+                        <li class="category-item" data-target="living">
+                            <span class="dropdown-item category-title">Living Room Tiles</span>
+                            <ul class="subcategory" id="living">
+                                <li><a class="dropdown-item" href="livingfloor.html">Floor Tiles</a></li>
+                                <li><a class="dropdown-item" href="livingwall.html">Wall Tiles</a></li>
+                               
+                            </ul>
+                        </li>
+
+                         <!-- Special Tiles -->
+                        <li class="category-item" data-target="special">
+                        <span class="dropdown-item category-title"><a href="special.html">Special Tiles</a></span>
+                       
+                        
+                            
+                        </li> 
+
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link luxora-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link luxora-link">Add to Cart 🛒</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link luxora-link contact-btn" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- ===== NAVBAR END ===== -->
+
+<section>
+<div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/banner-img/banner 1.png" class="img-fluid w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="images/banner-img/ChatGPT Image Jan 8, 2026, 06_00_44 PM.png" class="img-fluid w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="images/banner-img/ChatGPT Image Jan 8, 2026, 06_22_26 PM.png" class="img-fluid w-100">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+<div class="collection-section">
+  <h2 class="creative-title">
+    Explore Our <span class="highlight">Tiles</span> Collections
+  </h2>
+  <div class="underline"></div>
+</div>
+
+
+
+<section class="tiles-showcase">
+  <div class="showcase-header">
+    <h2 class="display-text">Luxora <span class="accent">Curations</span></h2>
+  </div>
+
+  <div class="glass-grid">
+  <a href=bedroom.html class="glass-card">
+      <img src="images/wall tiles/7.jpg" alt="Bedroom" class="card-bg">
+      <div class="card-overlay">
+        <span class="category-tag">Premium</span>
+        <h3 class="card-title">Bedroom Tiles</h3>
+        <p class="card-subtitle">Smooth Marbles & Textures</p>
+        <button class="explore-btn">Discover</button>
+      </div>
+     </a>
+
+ <a href=kitchen.html class="glass-card">
+      <img src="images/decent_and_modern_kitchen_floor_tiles.jpeg" alt="Kitchen" class="card-bg">
+      <div class="card-overlay">
+        <span class="category-tag">Durable</span>
+        <h3 class="card-title">Kitchen Tiles</h3>
+        <p class="card-subtitle">Anti-Slip & Heat Proof</p>
+        <button class="explore-btn">Discover</button>
+      </div>
+    </a>
+     <a href=living.html class="glass-card">
+      <img src="images/wall tiles/IMG6.webp" alt="living-tiles" class="card-bg">
+      <div class="card-overlay">
+        <span class="category-tag">Durable</span>
+        <h3 class="card-title">Livingroom Tiles</h3>
+        <p class="card-subtitle">Anti-Slip & Heat Proof</p>
+        <button class="explore-btn">Discover</button>
+      </div>
+    </a>
+     <a href=special.html class="glass-card">
+      <img src="images/wall tiles/IMAGES1.webp" alt="Kitchen" class="card-bg">
+      <div class="card-overlay">
+        <span class="category-tag">Premium</span>
+        <h3 class="card-title">Special Tiles</h3>
+        <p class="card-subtitle">Anti-Slip & Heat Proof</p>
+        <button class="explore-btn">Discover</button>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="faq-container">
+            <h2>FREQUENTLY ASKED QUESTIONS</h2>
+            <div class="faq-item">
+                <button class="faq-question">Is it possible to visit the showroom? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>The Ceramiche Keope showroom in Casalgrande (RE) is open to the public on weekdays, from 8:30 am to 12:30 pm and from 2:30 pm to 6:30 pm.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">How do I choose the most suitable floor? <span>+</span></button>
+                <div class="faq-answer">
+                    <p>Define the style, assess durability for high-traffic areas, and determine your budget including installation costs.</p>
+                </div>
+            </div>
+        </section>
+          
+    </div>
+<footer class="lux-footer">
+  <div class="footer-content">
+    <div class="footer-section brand-info">
+      <h2 class="footer-logo">LUXORA <span>TILES</span></h2>
+      <p>Premium flooring solutions crafted with elegance. We bring the world's finest textures to your doorstep.</p>
+      <div class="social-links">
+        <a href="#" class="social-icon">Fb</a>
+        <a href="#" class="social-icon">Ig</a>
+        <a href="#" class="social-icon">Tw</a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3>Quick Explore</h3>
+      <ul>
+        <li><a href="bedroom.html">Bedroom Collection</a></li>
+        <li><a href="kitchen.html">Kitchen Collection</a></li>
+        <li><a href="living.html">Livingroom Collection</a></li>
+        <li><a href="special.html">Specail Tiles</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Stay Updated</h3>
+      <p>Latest designs and offers directly to your inbox.</p>
+      <div class="newsletter-box">
+        <input type="email" placeholder="Your Email">
+        <button>Join</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 LuxoraTiles. All Rights Reserved.</p>
+  </div>
+
+</footer>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="JS/tiles.js"></script>
+
+</body>
+</html>
